@@ -7,7 +7,7 @@ cask "charge-watch" do
   desc "Menu bar app that warns when a Mac is plugged in but not really charging"
   homepage "https://github.com/maksimovic/charge-watch"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Charge Watch.app"
 
