@@ -15,7 +15,8 @@ cask "charge-watch" do
 
   zap trash: "~/Library/Containers/io.github.maksimovic.chargewatch"
 
-  caveats do
-    unsigned
-  end
+  caveats <<~EOS
+    Charge Watch is not signed with an Apple Developer ID. Install with
+    --no-quarantine, or allow it once under System Settings > Privacy & Security.
+  EOS
 end

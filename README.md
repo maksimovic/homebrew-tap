@@ -1,8 +1,12 @@
 # Homebrew tap
 
 ```sh
-brew install --cask --no-quarantine maksimovic/tap/charge-watch
+brew tap maksimovic/tap
+brew trust maksimovic/tap
+brew install --cask --no-quarantine charge-watch
 ```
+
+`brew trust` is needed once: Homebrew refuses casks from taps it does not know.
 
 Casks:
 
