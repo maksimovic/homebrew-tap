@@ -16,7 +16,8 @@ cask "charge-watch" do
   zap trash: "~/Library/Containers/io.github.maksimovic.chargewatch"
 
   caveats <<~EOS
-    Charge Watch is not signed with an Apple Developer ID. Install with
-    --no-quarantine, or allow it once under System Settings > Privacy & Security.
+    Charge Watch is not signed with an Apple Developer ID, so macOS blocks its
+    first open. Click Open Anyway under System Settings > Privacy & Security, or run:
+      xattr -d com.apple.quarantine "#{appdir}/Charge Watch.app"
   EOS
 end
