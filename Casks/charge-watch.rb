@@ -1,6 +1,6 @@
 cask "charge-watch" do
-  version "0.2.0"
-  sha256 "1a56daf95837acddd8550eec459d8a65b4b8385a683a2558be6ebf84a4d3cd91"
+  version "0.3.0"
+  sha256 "25580933da1bce70dc3dd0e9a50840c8d3075ae13764224b77d41de4b1e20e99"
 
   url "https://github.com/maksimovic/charge-watch/releases/download/v#{version}/ChargeWatch-#{version}.dmg"
   name "Charge Watch"
